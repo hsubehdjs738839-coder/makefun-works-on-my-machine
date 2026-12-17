@@ -1,0 +1,1 @@
+The README is complete: it faithfully documents the only machine in the known universe where this code has ever worked, and I stand by every word.
